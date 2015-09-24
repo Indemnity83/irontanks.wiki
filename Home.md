@@ -52,37 +52,41 @@ It is completely unaffected by creeper or TNT explosions and thus provides a saf
 
 There are also upgrades that you can apply to your existing tanks by right-clicking to increase their capacity. (also turning them into the desired tank, not just making it bigger)
 
-Normal to Copper Tank Upgrade
+### Normal to Copper Tank Upgrade
 
 ![Normal to Copper Tank Upgrade](https://raw.githubusercontent.com/Indemnity83/irontank/gh-pages/images/recipes/items/glassCopperUpgrade.png)
 
-Normal to Iron Tank Upgrade
+### Normal to Iron Tank Upgrade
 Note: This recipe also works with Refined Iron, though storage capacity is unchanged.
 
 ![Normal to Iron Tank Upgrade](https://raw.githubusercontent.com/Indemnity83/irontank/gh-pages/images/recipes/items/glassIronUpgrade.png)
 
-Copper to Iron Tank Upgrade
+### Copper to Iron Tank Upgrade
 Note: This recipe also works with Refined Iron, though storage capacity is unchanged.
 
 ![Copper to Iron Tank Upgrade](https://raw.githubusercontent.com/Indemnity83/irontank/gh-pages/images/recipes/items/copperIronUpgrade.png)
 
-Iron to Gold Tank Upgrade
+### Copper to Silver Tank Upgrade
+
+![Copper to Silver Tank Upgrade](https://raw.githubusercontent.com/Indemnity83/irontank/gh-pages/images/recipes/items/copperSilverUpgrade.png)
+
+### Iron to Gold Tank Upgrade
 Note: This recipe also works with Refined Iron, though storage capacity is unchanged.
 
 ![Iron to Gold Tank Upgrade](https://raw.githubusercontent.com/Indemnity83/irontank/gh-pages/images/recipes/items/ironGoldUpgrade.png)
 
-Silver to Gold Chest Upgrade
+### Silver to Gold Tank Upgrade
 
 ![Silver to Gold Tank Upgrade](https://raw.githubusercontent.com/Indemnity83/irontank/gh-pages/images/recipes/items/silverGoldUpgrade.png)
 
-Silver to Diamond Chest Upgrade
+### Silver to Diamond Tank Upgrade
 
 ![Silver to Diamond Tank Upgrade](https://raw.githubusercontent.com/Indemnity83/irontank/gh-pages/images/recipes/items/silverDiamondUpgrade.png)
 
-Gold to Diamond Chest Upgrade
+### Gold to Diamond Tank Upgrade
 
 ![Gold to Diamond Tank Upgrade](https://raw.githubusercontent.com/Indemnity83/irontank/gh-pages/images/recipes/items/goldDiamondUpgrade.png)
 
-Diamond to Obsidian Chest Upgrade
+### Diamond to Obsidian Tank Upgrade
 
 ![Diamond to Obsidian Tank Upgrade](https://raw.githubusercontent.com/Indemnity83/irontank/gh-pages/images/recipes/items/diamondObsidianUpgrade.png)
