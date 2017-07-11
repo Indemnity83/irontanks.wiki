@@ -1,33 +1,18 @@
-# Introduction
-One of the topics that the [original GitFlow article](http://nvie.com/posts/a-successful-git-branching-model/) doesn’t address at all is what scheme to adopt for your software’s version numbers.
+# Versioning Scheme
 
-But we believe that life is easier for everyone if version numbers mean the same thing to everyone who is working on a piece of software.
+Iron Tank's versioning scheme maintains the following convention: mcversion-paradigm.minor.patch.build. Minor mod releases are released infrequently (roughly following major releases of BuildCraft), while patch releases may be released as often as every week. Patch releases should never contain breaking changes.
 
-# Semantic Versioning
+When referencing the Iron Tanks mod in your modpack, always use a version constraint such as 1.1.*, since minor releases of Iron Tanks do include breaking changes. However, we strive to always ensure you may update to a new minor release in one day or less.
 
-[Semantic versioning](http://semver.org/) is a very simple scheme built around the `X.Y.Z.buildNo-buildQualifier` concept (for example `0.1.0.11-alpha`):
+Paradigm shifting releases are separated by many years and represent fundamental shifts in the mods architecture and conventions. Currently, there is no paradigm shifting release under development.
 
- - Increment **Z** when you fix something
- - Increment **Y** when you add a new feature
- - Increment **X** when you break backwards-compatibility or add major features
- - Increment **buildNo** automatically every time the project is built (this is done by Travis-ci automatically)
- - Use the **buildQualifier** to differentiate different builds off the same branch, and to differentiate between development (alpha), test (beta) and production builds.
+**Why Doesn't Laravel Use Semantic Versioning or the versioning recommended by Forge?**
 
-# Version Numbers And GitFlow Branches
+The primary reason for not using Semantic Versioning is because semantic versioning is a "reductionist" way of determining if two pieces of code are compatible. Even when using semantic versioning, you still must install the upgraded package and test it in your modpack to know if anything is actually incompatible with your code base.
 
-## Here’s what to build from which branch.
+The versioning scheme recommended by Forge is targeted for large mods, which have API's and potentially have sub-mods that rely on those APIs. Iron Tanks doesn't have anything like this, it's a simple add-on itself. 
 
- - Feature branches and the develop branch should always build alpha versions (e.g. `0.1.0.11-alpha`).
- - Release, hotfix and support branches should always build beta versions (e.g. `0.1.0.14-beta`).
- - The master branch should always build unqualified versions - versions without build numbers or build qualifiers (e.g. `0.1.0`).
-
-### Please remember:
-
-When you create a new branch, you need to **manually update** the version number and build qualifier. The provided tools cannot do this for you. There are tools to aid this though, you'll find the following commands may make it easier to manage the builds
-
- - `gradle bumpPatch`  
- - `gradle bumpMinor`  
- - `gradle bumpMajor`  
+So, instead, the Iron Tanks mod uses a versioning scheme that is more communicative of the actual scope of the release. Furthermore, since patch releases never contain intentional breaking changes, you should never receive a breaking change as long as your version constraints follow the  paradigm.minor.* convention.
 
 # What You Should Install Where
 
@@ -37,23 +22,10 @@ As a rule of thumb
  - **Beta versions** should be installed in **dedicated test environments**. In an emergency, a release candidate can be installed into the production environment if it addresses a major issue, but in this case the production release should be hot on the tails of any hotfix. 
  - **Releases** can be installed anywhere - and they are the only kind of build that should be installed into a **live environment**.
 
-# When to bump version numbers
+# Automatic Versioning
 
-## **Do** bump version numbers when:
+Iron Tanks makes use of automatic versioning in the build scripts (logic borrowed from Iron Tanks). paradigm.minor releases are tagged in the github repo (must be an annotated tag, not a lightweight tag). All commits after that tag are counted, which becomes the patch number.
 
- - Finish a release
- - Start a hotfix
+It is possible, likely even, that some patch numbers may be skipped, if commits fail to build, or are intentionally skipped (using the [skip ci] tag in the commit message). It is OK to skip patch numbers, the important part is that they increment and never break backward compatibility.  
 
-## **Do not** bump version numbers when:
-
- - Start a new feature
- - Finish a feature
- - Start a release
- - Finish a hotfix
-
-
-## The branches that should have their versions bumped are:
-
- - develop should have its major version bumped after a release from develop
- - support should have its minor version bumped after a release from support
- - hotfix should have its minor version bumped when started 
+When working locally, the build will be set to the short hash of the current commit; for official releases the build number is taken straight from the Travis-CI build tool.
