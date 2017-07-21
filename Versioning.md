@@ -30,12 +30,8 @@ When working locally, the build will be set to the short hash of the current com
 
 # Release Strategy
 
-Changes should never be directly committed to master. Instead, all changes and proposals should be done as a pull request against the Minecraft branch for the version the change applies to. Once accepted, the PR will be squashed into a single commit and rebased into the appropriate branch(es) (no merge commits).  
+Changes should never be directly committed to the release branches. Instead, all changes and proposals should be done as a pull request against the development branch. Once accepted, the PR will be squashed into a single commit and rebased into development. Once a release is ready a single merge commit will be done to bring the release branch up to date with the develop branch. This way we retain the history of the development branch while maintaining specific commits to the release branch. 
 
-Every commit to a release branch will trigger an automatic build on Travis-ci. If that build succeeds, the built jar will be uploaded to CurseForge automatically as a beta.
+Every commit to a release branch will trigger an automatic build on Travis-ci. If that build succeeds, the built jar will be uploaded to CurseForge automatically as a release.
 
-> Note, curse forces alpha, beta and release as designations; even though the files are automatically marked 'beta' these aren't really beta, they're more like 'latest'. A file marked 'release' on Curse is the generally accepted stable version. 
-
-> Truly beta versions will be marked as such (e.g. irontank-1.11.2-2.0.0-**beta**.jar)
-
-If the build is stable; the file will be edited on Curse and changed it to stable. We'll try to do this right away so there's no confusion.
+If a critical issue is found in a release a hotfix may be created directly off the release branch and merged back into both release and develop. 
