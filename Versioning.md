@@ -1,5 +1,3 @@
-# Versioning Scheme
-
 Iron Tank's versioning scheme maintains the following convention: mcversion-paradigm.minor.patch.build. Minor mod releases are released infrequently (roughly following major releases of BuildCraft), while patch releases may be released as often as every week. Patch releases should never contain breaking changes.
 
 When referencing the Iron Tanks mod in your modpack, always use a version constraint such as 1.1.*, since minor releases of Iron Tanks do include breaking changes. However, we strive to always ensure you may update to a new minor release in one day or less.
