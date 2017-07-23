@@ -3,7 +3,7 @@
 * [[Install]]
 * [[FAQ|Frequently-asked-questions]]
 
-**[[Blocks]]**
+**[[Tanks]]**
 
 * [[glass_tank|Glass Tank]]
 * [[copper_tank|Copper Tank]]
@@ -13,7 +13,7 @@
 * [[diamond_tank|Diamond Tank]]
 * [[obsidian_tank|Obsidian Tank]]
 
-**[[Items]]**
+**[[Upgrades]]**
 
 * [[Glass to Copper Tank Upgrade]]
 * [[Glass to Iron Tank Upgrade]]
