@@ -11,7 +11,7 @@ Please read this if you have a question, it might have been answered before.
 <br></br>
 
 ## Where can I translate Iron Tanks?
-We use [GetLocalization.com](http://www.getlocalization.com/irontanks/) for the translation of Iron Tanks. Create an account on [GetLocalization.com](http://www.getlocalization.com/irontanks/) and start translating! We will put your changes in one of the next updates for everyone to enjoy!
+[POEditor.com](https://poeditor.com/join/project/tDDvawNto9) has generously provided services for the translation of Iron Tanks. Go [join the Iron Tanks project](https://poeditor.com/join/project/tDDvawNto9) and start translating! We will put your changes in one of the next updates for everyone to enjoy!
 
 <br></br>
 <br></br>
