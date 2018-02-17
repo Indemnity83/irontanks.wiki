@@ -15,15 +15,14 @@
 
 **[[Upgrades]]**
 
-* [[Glass to Copper Tank Upgrade|Upgrades#glass-to-copper-tank-upgrade]]
-* [[Glass to Iron Tank Upgrade|Upgrades#glass-to-iron-tank-upgrade]]
-* [[Copper to Iron Tank Upgrade|Upgrades#copper-to-iron-tank-upgrade]]
-* [[Copper to Silver Tank Upgrade|Upgrades#copper-to-silver-tank-upgrade]]
-* [[Iron to Gold Tank Upgrade|Upgrades#iron-to-gold-tank-upgrade]]
-* [[Silver to Gold Tank Upgrade|Upgrades#silver-to-gold-tank-upgrade]]
-* [[Silver to Diamond Tank Upgrade|Upgrades#silver-to-diamond-tank-upgrade]]
-* [[Gold to Diamond Tank Upgrade|Upgrades#gold-to-diamond-tank-upgrade]]
-* [[Diamond to Obsidian Tank Upgrade|Upgrades#diamond-to-obsidian-tank-upgrade]]
+* [[Glass to Copper|Upgrades#glass-to-copper-tank-upgrade]]
+* [[Glass to Iron|Upgrades#glass-to-iron-tank-upgrade]]
+* [[Copper to Iron|Upgrades#copper-to-iron-tank-upgrade]]
+* [[Copper to Silver|Upgrades#copper-to-silver-tank-upgrade]]
+* [[Iron to Gold|Upgrades#iron-to-gold-tank-upgrade]]
+* [[Silver to Gold|Upgrades#silver-to-gold-tank-upgrade]]
+* [[Gold to Diamond|Upgrades#gold-to-diamond-tank-upgrade]]
+* [[Diamond to Obsidian|Upgrades#diamond-to-obsidian-tank-upgrade]]
 
 **Other**
 
